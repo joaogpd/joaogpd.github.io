@@ -125,8 +125,8 @@ export const EDUCATION: EducationItem[] = [
       pt: '2022 – Previsão 2027',
     },
     metrics: {
-      en: 'GPA: 9.3 / 10 · Fundação Behring Scholar (100% merit tuition)',
-      pt: 'CR: 9,3 / 10 · Bolsista Fundação Behring (100% mérito)',
+      en: 'Fundação Behring Scholar (100% merit tuition)',
+      pt: 'Bolsista Fundação Behring (100% mérito)',
     },
     details: {
       en: 'Inaugural-cohort Fundação Behring Scholar. Focus on embedded systems, computer architecture, operating systems, low-level C, and reactive systems.',
