@@ -21,8 +21,8 @@ export const UI_COPY = {
   },
   hero: {
     badge: {
-      en: 'Computer Engineering @ PUC-Rio · 9.3/10 GPA · Behring Scholar',
-      pt: 'Engenharia de Computação @ PUC-Rio · CR 9,3/10 · Bolsista Behring',
+      en: 'Computer Engineering @ PUC-Rio · Behring Scholar',
+      pt: 'Engenharia de Computação @ PUC-Rio · Bolsista Behring',
     },
     summary: {
       en: 'Computer Engineering undergraduate (PUC-Rio & Politecnico di Milano exchange) with 3+ years of embedded-systems and intermittent-computing research, plus professional software engineering experience in Python, BigQuery/SQL, and applied ML.',
