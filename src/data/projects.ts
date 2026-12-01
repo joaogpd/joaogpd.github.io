@@ -22,6 +22,47 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
+    id: 'msp430nes',
+    repoName: 'msp430nes',
+    title: {
+      en: 'msp430nes — NES Emulator on an MSP430FR5994',
+      pt: 'msp430nes — Emulador de NES em um MSP430FR5994',
+    },
+    tagline: {
+      en: 'A full NES emulator on a 16 MHz, 8 KB-SRAM microcontroller, streaming the picture over UART as coloured Unicode terminal graphics.',
+      pt: 'Um emulador de NES completo em um microcontrolador de 16 MHz com 8 KB de SRAM, transmitindo a imagem via UART como gráficos Unicode coloridos no terminal.',
+    },
+    description: {
+      en: 'The LaunchPad does everything: 6502 CPU, picture processing, rendering and input. The picture is encoded as 256-colour ANSI Unicode octant characters and sent over a 1 Mbaud UART to a plain terminal, which also sends the keyboard back. No PC-side software is needed beyond the terminal. Runs Mapper 0 (NROM) games at 94–100% of real speed; work in progress (no sound yet).',
+      pt: 'O LaunchPad faz tudo: CPU 6502, processamento de imagem, renderização e entrada. A imagem é codificada em caracteres Unicode octantes ANSI de 256 cores e enviada por uma UART de 1 Mbaud a um terminal comum, que também devolve o teclado. Nenhum software no PC além do terminal. Roda jogos Mapper 0 (NROM) a 94–100% da velocidade real; em desenvolvimento (ainda sem som).',
+    },
+    category: 'embedded',
+    featured: true,
+    year: '2026',
+    primaryLanguage: 'C',
+    tags: ['MSP430FR5994', 'Emulation', '6502', 'MSP430X Assembly', 'ANSI Terminal Graphics'],
+    githubUrl: 'https://github.com/joaogpd/msp430nes',
+    hardware: {
+      en: 'TI MSP-EXP430FR5994 LaunchPad (16 MHz, 8 KB SRAM, 256 KB FRAM) + FTDI USB-serial at 1 Mbaud',
+      pt: 'TI MSP-EXP430FR5994 LaunchPad (16 MHz, 8 KB SRAM, 256 KB FRAM) + FTDI USB-serial a 1 Mbaud',
+    },
+    toolchain: ['TI Code Composer Studio 12.5', 'TI v21.6.1.LTS', 'MSP430X Assembly', 'Python tooling', 'GCC host test harness'],
+    highlights: [
+      {
+        en: 'Hand-written MSP430X assembly 6502 core (about 30 MSP430 cycles per 6502 instruction) with the 6502 registers kept in MSP430 registers, plus a C reference core.',
+        pt: 'Núcleo 6502 escrito à mão em assembly MSP430X (cerca de 30 ciclos do MSP430 por instrução 6502), com os registradores do 6502 mantidos em registradores do MSP430, além de um núcleo de referência em C.',
+      },
+      {
+        en: 'Incremental terminal renderer: only changed cells are sent, and scrolling uses insert/delete-character.',
+        pt: 'Renderizador incremental no terminal: só as células alteradas são enviadas e a rolagem usa inserção/remoção de caracteres.',
+      },
+      {
+        en: 'Power-off-safe save states in FRAM with ROM and payload CRCs, and a PC test harness that checks frame-by-frame hashes between CPU core variants.',
+        pt: 'Save states em FRAM resistentes a desligamento, com CRC da ROM e dos dados, e um harness de testes no PC que compara hashes quadro a quadro entre variantes do núcleo da CPU.',
+      },
+    ],
+  },
+  {
     id: 'msp430drivers',
     repoName: 'msp430drivers',
     title: {
